@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Shiqi Ran 👋
 
-<!--
-**Ranseti1/Ranseti1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### From Data to Decisions, From Ideas to Products.
 
-Here are some ideas to get you started:
+I'm a master's student in Applied Statistics at
+Southwestern University of Finance and Economics.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy exploring real-world business problems,
+understanding how data can inform better decisions,
+and building tools that make everyday work easier.
+
+My current interests include:
+
+- 📊 Data Analytics & Business Intelligence
+- 🧪 Experimentation & Causal Inference
+- 🛠️ Data Products & AI Applications
