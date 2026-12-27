@@ -1,16 +1,14 @@
-# Hi, I'm Shiqi Ran 👋
+[English] · [简体中文](./README.zh.md)
 
-### From Data to Decisions, From Ideas to Products.
+Hi, I'm Shiqi Ran 👋
 
-I'm a master's student in Applied Statistics at
-Southwestern University of Finance and Economics.
+From Data to Decisions, From Ideas to Products.
 
-I enjoy exploring real-world business problems,
-understanding how data can inform better decisions,
-and building tools that make everyday work easier.
+I'm a master's student in Applied Statistics at Southwestern University of Finance and Economics.
+
+I enjoy exploring real-world business problems, understanding how data can inform better decisions, and building tools that make everyday work easier.
 
 My current interests include:
-
 - 📊 Data Analytics & Business Intelligence
 - 🧪 Experimentation & Causal Inference
 - 🛠️ Data Products & AI Applications
