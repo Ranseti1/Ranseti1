@@ -1,6 +1,6 @@
 [English] · [简体中文](./README.zh.md)
 
-Hi, I'm Shiqi Ran 👋
+Hi, I'm Ranseti1 👋
 
 From Data to Decisions, From Ideas to Products.
 
